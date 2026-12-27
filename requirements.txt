@@ -1,0 +1,13 @@
+pandas
+numpy
+openpyxl
+pyarrow
+scikit-learn
+matplotlib
+tiktoken
+requests
+openai
+anthropic
+sentence-transformers
+python-dotenv
+jupyter
